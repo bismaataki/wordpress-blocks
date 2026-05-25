@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "custom-multi-blocks/accordion",
+	"version": "0.1.0",
+	"title": "Accordion",
+	"category": "widgets",
+	"icon": "menu",
+	"description": "Accordion Parent Block",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "custom-multi-blocks",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.scss",
+	"style": "file:./style.scss"
+}

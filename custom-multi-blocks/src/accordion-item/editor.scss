@@ -1,0 +1,22 @@
+.wp-block-custom-multi-blocks-accordion-item {
+	border: 2px solid #0073aa;
+	background: #f4f8fb;
+	border-radius: 10px;
+	margin-bottom: 15px;
+	overflow: hidden;
+}
+
+.wp-block-custom-multi-blocks-accordion-item .accordion-title {
+	background: #0073aa;
+	color: #ffffff;
+	padding: 15px;
+	margin: 0;
+	font-size: 22px;
+	font-weight: 700;
+}
+
+.wp-block-custom-multi-blocks-accordion-item .accordion-content {
+	padding: 15px;
+	background: #ffffff;
+	color: #333333;
+}
