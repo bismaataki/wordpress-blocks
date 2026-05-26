@@ -20,6 +20,36 @@ return array(
 		'editorScript' => 'file:./index.js',
 		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css',
-		'viewScript' => 'file:./view.js'
+		'viewScript' => 'file:./view.js',
+		'attributes' => array(
+			'buttonText' => array(
+				'type' => 'string',
+				'default' => 'Click Me'
+			),
+			'buttonUrl' => array(
+				'type' => 'string',
+				'default' => '#'
+			),
+			'backgroundColor' => array(
+				'type' => 'string',
+				'default' => '#000000'
+			),
+			'textColor' => array(
+				'type' => 'string',
+				'default' => '#ffffff'
+			),
+			'borderRadius' => array(
+				'type' => 'number',
+				'default' => 10
+			),
+			'paddingX' => array(
+				'type' => 'number',
+				'default' => 20
+			),
+			'paddingY' => array(
+				'type' => 'number',
+				'default' => 12
+			)
+		)
 	)
 );

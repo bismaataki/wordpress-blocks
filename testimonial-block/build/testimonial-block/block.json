@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/testimonial-block",
+  "version": "0.1.0",
+  "title": "Testimonial Block",
+  "category": "widgets",
+  "icon": "format-quote",
+  "description": "Testimonial block with image, name, position and text.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "default": ""
+    },
+    "position": {
+      "type": "string",
+      "default": ""
+    },
+    "testimonial": {
+      "type": "string",
+      "default": ""
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "bgColor": {
+      "type": "string",
+      "default": "yellow"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "red"
+    }
+  },
+  "textdomain": "testimonial-block",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

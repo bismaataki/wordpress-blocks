@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "create-block/service-card-block",
+	"version": "0.1.0",
+	"title": "Service Card",
+	"category": "widgets",
+	"icon": "screenoptions",
+	"description": "Service card block with icon, title and description.",
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"icon": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": "Service Title"
+		},
+		"description": {
+			"type": "string",
+			"default": "Short service description goes here."
+		},
+		"backgroundColor": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"textColor": {
+			"type": "string",
+			"default": "#111111"
+		},
+		"borderRadius": {
+			"type": "number",
+			"default": 12
+		}
+	},
+	"textdomain": "service-card-block",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

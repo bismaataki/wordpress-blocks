@@ -1,0 +1,23 @@
+.testimonial-block {
+	border: 1px solid #ddd;
+	padding: 20px;
+	border-radius: 10px;
+	text-align: center;
+
+	img {
+		width: 80px;
+		height: 80px;
+		border-radius: 50%;
+		object-fit: cover;
+		margin-bottom: 10px;
+	}
+
+	h4 {
+		margin: 10px 0 5px;
+	}
+
+	span {
+		color: gray;
+		font-size: 14px;
+	}
+}
